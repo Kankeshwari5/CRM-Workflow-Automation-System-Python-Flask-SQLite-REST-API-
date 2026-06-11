@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+</head>
+<body>
+
+<h1>CRM Dashboard</h1>
+
+<p>Total Leads: {{ total }}</p>
+<p>Won Leads: {{ won }}</p>
+<p>Lost Leads: {{ lost }}</p>
+
+<table border="1">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Status</th>
+</tr>
+
+{% for lead in leads %}
+<tr>
+<td>{{ lead[0] }}</td>
+<td>{{ lead[1] }}</td>
+<td>{{ lead[2] }}</td>
+<td>{{ lead[5] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
